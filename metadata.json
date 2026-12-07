@@ -1,0 +1,6 @@
+{
+  "name": "MARQEI",
+  "description": "Sistema de gestão e agendamento para salões, barbearias, clínicas de estética, estúdios de beleza e profissionais autônomos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
