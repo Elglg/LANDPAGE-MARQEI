@@ -25,7 +25,7 @@ export function HeroSection({ onOpenLightbox }: HeroSectionProps) {
             </h1>
 
             <p className="text-base sm:text-[1.15rem] text-[#5E554E] leading-relaxed max-w-[560px]">
-              No MARQEI, seu cliente pede o horário pelo seu link, só nos horários que você liberou, e você aprova com um toque. Agenda, clientes e financeiro num lugar só — pra saber quanto entrou, quanto saiu e quanto sobrou, sem chutar.
+              Seu cliente pede pelo link. Você aprova com um toque. Agenda e financeiro num lugar só, sem chutar quanto sobrou.
             </p>
 
             <div className="flex flex-wrap items-center gap-3 mt-7 mb-4">
