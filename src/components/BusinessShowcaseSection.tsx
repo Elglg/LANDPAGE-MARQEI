@@ -204,7 +204,7 @@ export function BusinessShowcaseSection({ onOpenLightbox }: BusinessShowcaseSect
               </p>
               <div className="flex flex-wrap gap-2.5">
                 <a
-                  href="https://marqeiagendamento.netlify.app/?p=conta2-7aadd7#agendar"
+                  href="https://marqeiagendamento.vercel.app/?p=conta2-a1b58b"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 text-sm font-bold text-[#1B1410] bg-white border-2 border-[#F0E2D4] hover:border-[#1D4ED8] rounded-[14px] transition-colors"

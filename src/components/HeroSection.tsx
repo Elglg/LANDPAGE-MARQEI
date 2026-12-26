@@ -1,4 +1,4 @@
-import { ArrowRight, Calendar, Check, DollarSign, Users } from 'lucide-react';
+import { ArrowRight, Calendar, Check, CheckCircle2, DollarSign, Link2 } from 'lucide-react';
 import type { LightboxImage } from './ScreenLightbox';
 
 interface HeroSectionProps {
@@ -13,19 +13,19 @@ export function HeroSection({ onOpenLightbox }: HeroSectionProps) {
           {/* Left Column */}
           <div className="lg:col-span-7">
             <div className="inline-flex items-center gap-2 bg-[#FFF1E4] text-[#B84A06] border border-[#FFD9B8] rounded-xl px-3.5 py-1.5 text-xs font-extrabold tracking-[0.06em] uppercase">
-              <Calendar className="w-4 h-4" />
+              <Calendar className="w-4 h-4 shrink-0" />
               <span>Para quem atende com hora marcada</span>
             </div>
 
-            <h1 className="font-display text-[clamp(2.35rem,5vw,3.9rem)] font-extrabold tracking-[-0.04em] leading-[1.05] text-[#1B1410] mt-5 mb-4 text-balance">
-              Pare de caçar horário no WhatsApp.{' '}
+            <h1 className="font-display text-[clamp(1.95rem,5vw,3.9rem)] font-extrabold tracking-[-0.04em] leading-[1.06] text-[#1B1410] mt-5 mb-4 text-balance">
+              Você não precisa largar o WhatsApp.{' '}
               <em className="not-italic text-[#B84A06] bg-[linear-gradient(transparent_62%,rgba(255,122,26,0.28)_62%)]">
-                Abra a agenda e veja o seu dia.
+                Pare de ser a secretária dele.
               </em>
             </h1>
 
             <p className="text-base sm:text-[1.15rem] text-[#5E554E] leading-relaxed max-w-[560px]">
-              O MARQEI reúne agenda, clientes, estoque, financeiro e agendamento online em um só painel, no celular ou no computador — para quem atende sozinho ou com equipe.
+              No MARQEI, seu cliente pede o horário pelo seu link, só nos horários que você liberou, e você aprova com um toque. Agenda, clientes e financeiro num lugar só — pra saber quanto entrou, quanto saiu e quanto sobrou, sem chutar.
             </p>
 
             <div className="flex flex-wrap items-center gap-3 mt-7 mb-4">
@@ -33,24 +33,32 @@ export function HeroSection({ onOpenLightbox }: HeroSectionProps) {
                 href="https://painelmarqei.vercel.app"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 text-base font-extrabold text-[#1B1410] bg-[#FF7A1A] hover:bg-[#FF9548] rounded-[14px] shadow-[0_10px_26px_rgba(255,122,26,0.32)] hover:-translate-y-0.5 transition-all duration-150 whitespace-nowrap"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 text-base font-extrabold text-[#1B1410] bg-[#FF7A1A] hover:bg-[#FF9548] rounded-[14px] shadow-[0_10px_26px_rgba(255,122,26,0.32)] hover:-translate-y-0.5 transition-all duration-150 sm:whitespace-nowrap text-center"
               >
-                <span>Quero organizar minha agenda</span>
-                <ArrowRight className="w-4 h-4" />
+                <span>Testar grátis por 7 dias</span>
+                <ArrowRight className="w-4 h-4 shrink-0" />
               </a>
 
               <a
-                href="#telas"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 text-base font-bold text-[#1B1410] bg-white border-2 border-[#F0E2D4] hover:border-[#FF7A1A] rounded-[14px] hover:-translate-y-0.5 transition-all duration-150 whitespace-nowrap"
+                href="https://marqeiagendamento.vercel.app/?p=conta2-a1b58b"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 text-base font-bold text-[#1B1410] bg-white border-2 border-[#F0E2D4] hover:border-[#FF7A1A] rounded-[14px] hover:-translate-y-0.5 transition-all duration-150 sm:whitespace-nowrap text-center"
               >
-                <span>Ver o sistema por dentro</span>
+                <span>Ver uma página de agendamento</span>
               </a>
             </div>
 
-            <p className="flex items-center gap-2 text-sm text-[#5E554E]">
-              <Check className="w-[18px] h-[18px] text-[#B84A06] shrink-0" />
-              <span>Teste grátis por 7 dias. Depois, a partir de R$ 29,90 por mês via Pix.</span>
-            </p>
+            <div className="space-y-1.5 text-sm text-[#5E554E]">
+              <p className="flex items-start gap-2">
+                <Check className="w-[18px] h-[18px] text-[#B84A06] shrink-0 mt-0.5" />
+                <span>Sem fidelidade, pagamento via Pix</span>
+              </p>
+              <p className="flex items-start gap-2">
+                <Check className="w-[18px] h-[18px] text-[#B84A06] shrink-0 mt-0.5" />
+                <span>Individual R$ 29,90/mês (agenda + financeiro) · Business R$ 49,90/mês (com o link de agendamento)</span>
+              </p>
+            </div>
           </div>
 
           {/* Right Column: Tilted Mobile Agenda Frame + Floating Callouts */}
@@ -78,18 +86,18 @@ export function HeroSection({ onOpenLightbox }: HeroSectionProps) {
             </button>
 
             <div className="hidden lg:flex items-center gap-2 bg-white border border-[#F0E2D4] rounded-[14px] px-3.5 py-2.5 text-[13px] font-extrabold text-[#1B1410] shadow-[0_12px_30px_rgba(80,35,0,0.14)] absolute left-0 top-[18%]">
-              <Calendar className="w-[18px] h-[18px] text-[#B84A06]" />
-              <span>Agenda do dia</span>
+              <Link2 className="w-[18px] h-[18px] text-[#B84A06]" />
+              <span>Cliente pede pelo link</span>
             </div>
 
             <div className="hidden lg:flex items-center gap-2 bg-white border border-[#F0E2D4] rounded-[14px] px-3.5 py-2.5 text-[13px] font-extrabold text-[#1B1410] shadow-[0_12px_30px_rgba(80,35,0,0.14)] absolute -right-1 top-[52%]">
               <DollarSign className="w-[18px] h-[18px] text-[#B84A06]" />
-              <span>Entradas e saídas</span>
+              <span>Entrou · saiu · sobrou</span>
             </div>
 
             <div className="hidden lg:flex items-center gap-2 bg-white border border-[#F0E2D4] rounded-[14px] px-3.5 py-2.5 text-[13px] font-extrabold text-[#1B1410] shadow-[0_12px_30px_rgba(80,35,0,0.14)] absolute left-[4%] bottom-[8%]">
-              <Users className="w-[18px] h-[18px] text-[#B84A06]" />
-              <span>Clientes</span>
+              <CheckCircle2 className="w-[18px] h-[18px] text-[#B84A06]" />
+              <span>Você aprova em 1 toque</span>
             </div>
           </div>
         </div>
